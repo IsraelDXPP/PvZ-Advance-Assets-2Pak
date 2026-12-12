@@ -1898,3 +1898,301 @@ Día nublado: Infinito
 
 [CLOUDS_ARE_ROLLING_OUT]
 ¡Los nubarrones se están disipando!
+
+[MOD_ITEM14_LABEL]
+# Desbloquear todo no toca tu partida: al apagarlo todo vuelve como estaba
+
+[MOD_ITEM18_LABEL]
+Mostrar vida de plantas: 
+
+[MOD_ITEM21_LABEL]
+Mostrar vida de zombis:
+
+[MOD_ITEM25_LABEL]
+Mostrar información del juego:
+
+[MOD_ITEM28_LABEL]
+Diversión
+
+[MOD_ITEM42_LABEL]
+Lluvias:
+
+[MOD_ITEM47_LABEL]
+Efectos visuales:
+
+[MOD_ITEM53_LABEL]
+Ajustes del nivel
+
+[MOD_ITEM62_LABEL]
+Rondas de supervivencia infinita:
+
+[MOD_ITEM66_LABEL]
+Ajustes de ranuras de semillas
+
+[MOD_ITEM72_LABEL]
+Ajustes de proyectiles
+
+[MOD_ITEM83_LABEL]
+Lluvia de proyectiles:
+
+[MOD_ITEM87_LABEL]
+Marca los tipos de zombi:
+
+[MOD_ITEM120_LABEL]
+Disposición del campo 
+
+[MOD_ITEM130_LABEL]
+Otros objetos:
+
+[MOD_ITEM134_LABEL]
+Remover:
+
+[MOD_ITEM140_LABEL]
+Misceláneo:
+
+[MOD_ITEM144_LABEL]
+Formaciones rápidas
+
+[MOD_ITEM147_LABEL]
+Exportar / importar formación:
+
+[MOD_ITEM151_LABEL]
+# Puedes colocar formaciones con el juego en pausa
+
+[MOD_169_LABEL]
+D.E.P.: elegir cualquier nivel
+
+[ACHIEVEMENT_RIP_FINAL_REST]
+Descanso final
+
+[ACHIEVEMENT_RIP_FINAL_REST_TEXT]
+Completa todos los niveles de Descanse en paz en un intento.
+
+[ACHIEVEMENT_RIP_LIFE_WELL_LIVED]
+Vida bien vivida
+
+[ACHIEVEMENT_RIP_LIFE_WELL_LIVED_TEXT]
+Completa todos los niveles de Descanse en paz sin perder ni una cortadora de césped.
+
+[ACHIEVEMENT_CLOUD_COVER]
+Cobertura de nubes
+
+[ACHIEVEMENT_CLOUD_COVER_TEXT]
+Completa todos los niveles de Día nublado.
+
+[QP_HEADER_ADVENTURE]
+Aventura
+
+[QP_HEADER_ADVENTURE_PLUS]
+Aventura+
+
+[QP_HEADER_ADVENTURE_RIP]
+Aventura D. E. P.
+
+[QP_HEADER_CLOUDY_DAY]
+Día nublado
+
+[RIP_LEVER_MODE]
+Modo
+
+[RIP_LEVER_NAME]
+D.E.P.
+
+[RIP_UNLOCK_MESSAGE]
+Juega más en modo Aventura para desbloquear el modo Descanse en paz.
+
+[RIP_DESCRIPTION]
+En el modo Descanse en paz, solo tendrás un intento para completar todos los niveles de Aventura.
+
+[RIP_HELP_LOSE]
+Si pierdes cualquier nivel, se acabó. Punto y final.
+
+[RIP_HELP_MOWER]
+... y solo tendrás una cortadora de césped al azar.
+
+[RIP_RUN_ENDED]
+Tu intento de Descanse en paz ha acabado en {LEVEL}.
+
+[RIP_ABANDON_CONFIRM]
+¿Seguro que quieres abandonar tu intento de Descanse en paz?
+
+[CRAZY_DAVE_3510]
+Pero no saben con quién se la juegan. ¡Estamos DE LA OLLA!
+
+[CRAZY_DAVE_3511]
+¡Da comienzo a la acción y lánzate a intentarlo! ¡Quien gane lo conquistará todo!
+
+[CRAZY_DAVE_3500]
+Ya está todo en juego. Todo el percal desplegado.
+
+[CRAZY_DAVE_3501]
+Si un zombi consigue pasar, se acabó. Empezamos de cero.
+
+[CRAZY_DAVE_3502]
+Y no hay cosa que más coraje me dé que perder posiciones.
+
+[RIP_RUN_HISTORY]
+Historial
+
+[RIP_DATE_STARTED]
+Fecha de inicio
+
+[RIP_PROFILE_NAME]
+Nombre de perfil
+
+[RIP_HIGHEST_LEVEL]
+Nivel más alto
+
+[RIP_STATUS]
+Estado
+
+[RIP_COMPLETED]
+Completado
+
+[RIP_LOST]
+Derrota
+
+[RIP_IN_PROGRESS]
+En progreso
+
+[RIP_RESET]
+Restablecer
+
+[RIP_RUN_ABANDON]
+Abandonar
+
+[RIP_HELP]
+Ayuda
+
+[RIP_RUN_COMPLETE_TITLE]
+¡Intento de D.E.P. completado!
+
+[RIP_RUN_COMPLETE_DESCRIPTION]
+50 niveles completados sin un solo cerebro devorado. Todo un logro (o dos si no pierdes ninguna cortadora de césped).
+
+[RIP_CLOSE]
+Cerrar
+
+[DLG_EFFECTS_TITLE]
+Efectos
+
+[DLG_EFFECT_FUTURE_LABEL]
+Zombis del futuro
+
+[DLG_EFFECT_FUTURE_INFO]
+Los zombis llevan gafas del futuro.
+
+[DLG_EFFECT_MUSTACHE_LABEL]
+Bigotes
+
+[DLG_EFFECT_MUSTACHE_INFO]
+Los zombis llevan bigote.
+
+[DLG_EFFECT_TRICKEDOUT_LABEL]
+Cortacéspedes tuneados
+
+[DLG_EFFECT_TRICKEDOUT_INFO]
+Los cortacéspedes salen tuneados.
+
+[DLG_EFFECT_DAISIES_LABEL]
+Margaritas
+
+[DLG_EFFECT_DAISIES_INFO]
+Los zombis dejan margaritas al morir. Árbol de la sabiduría: 100.
+
+[DLG_EFFECT_PINATA_LABEL]
+Piñata
+
+[DLG_EFFECT_PINATA_INFO]
+Los zombis sueltan caramelos al morir. Árbol de la sabiduría: 1000.
+
+[DLG_EFFECT_DANCE_LABEL]
+Baile
+
+[DLG_EFFECT_DANCE_INFO]
+Los zombis bailan. Árbol de la sabiduría: 500.
+
+[DLG_EFFECT_SUKHBIR_LABEL]
+Sukhbir
+
+[DLG_EFFECT_SUKHBIR_INFO]
+Otras voces para los zombis.
+
+[DLG_EFFECT_RETRO_PEA_LABEL]
+Lanzaguisantes retro
+
+[DLG_EFFECT_RETRO_PEA_INFO]
+El lanzaguisantes y sus guisantes en pixel art.
+
+[DLG_EFFECT_RETRO_ZOMBIE_LABEL]
+Zombi retro
+
+[DLG_EFFECT_RETRO_ZOMBIE_INFO]
+El zombi normal y el del flotador en pixel art.
+
+[DLG_EFFECT_DECEMBER_LABEL]
+Navidad siempre
+
+[DLG_EFFECT_DECEMBER_INFO]
+Todos los zombis y plantas que pueden llevar accesorios navideños los llevan, sin esperar a diciembre ni a la suerte.
+
+[DLG_EFFECT_PARTY_LABEL]
+Modo fiesta
+
+[DLG_EFFECT_PARTY_INFO]
+La fiesta de Replanted: zombis, girasol, petacereza y podadoras de fiesta, con confeti.
+
+[DLG_EFFECT_MOWERFX_LABEL]
+Partículas en la podadora
+
+[DLG_EFFECT_MOWERFX_INFO]
+La tierra y el humo de Replanted cuando la podadora atropella un zombi.
+
+[DLG_EFFECT_CABBAGE_LABEL]
+Col catapulta oculta
+
+[DLG_EFFECT_CABBAGE_INFO]
+La col catapulta con su apariencia secreta de Replanted.
+
+[DLG_EFFECT_HD_LABEL]
+Zombis y plantas HD
+
+[DLG_EFFECT_HD_INFO]
+Plantas y zombis con los dibujos de Replanted, mucho mas nitidos. Aviso: usa mucha memoria y puede bajar los FPS o alargar las cargas, sobre todo en moviles y equipos modestos. Desactivado por defecto.
+
+[DLG_EFFECT_HEADCRAB_LABEL]
+Headcrab
+
+[DLG_EFFECT_HEADCRAB_INFO]
+El zombi del cono, con bata y un headcrab.
+
+[DLG_PAUSE_ON_START_LABEL]
+Listos al continuar
+
+[DLG_PAUSE_ON_START_INFO]
+Al continuar un nivel empezado, salen «Preparados, listos, ¡a plantar!» antes de seguir. Desactivado por defecto.
+
+[DLG_DYNAMIC_SKY_LABEL]
+Nubes dinámicas
+
+[DLG_DYNAMIC_SKY_INFO]
+El cielo de Replanted se mueve detrás del fondo. Desactivado, se ve el cielo pintado de siempre. Desactivado por defecto.
+
+[DLG_SCREEN_SHAKE_LABEL]
+Sacudida de pantalla
+
+[DLG_SCREEN_SHAKE_INFO]
+La pantalla tiembla con las explosiones y los golpes, como en Replanted.
+
+[DLG_VIBRATION_LABEL]
+Vibración
+
+[DLG_VIBRATION_INFO]
+Vibran el mando o el teléfono con las explosiones y los ataques del Dr. Zomboss.
+
+[DLG_HEAD_PHYSICS_LABEL]
+Caída de cabeza
+
+[DLG_HEAD_PHYSICS_INFO]
+Las cabezas de los zombis caen, giran y ruedan como en Replanted, según el terreno. Desactivado por defecto.
+
